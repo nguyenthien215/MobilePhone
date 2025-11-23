@@ -1,0 +1,133 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "iPhone 17 256GB ",
+            "price": 17000000,
+            "image": "http://localhost:3000/img/iphone17-256.webp",
+            "info": "Miễn phí giao hàng"
+        },
+        {
+            "id": 2,
+            "name": "iPhone 17 512GB ",
+            "price": 20000000,
+            "image": "http://localhost:3000/img/iphone17-512.webp",
+            "info": "Miễn phí giao hàng"
+        },
+        {
+            "id": 3,
+            "name": "iPhone Air 256GB ",
+            "price": 22000000,
+            "image": "http://localhost:3000/img/iphoneAir-256.webp",
+            "info": "Miễn phí giao hàng"
+        },
+        {
+            "id": 4,
+            "name": "iPhone Air 512GB ",
+            "price": 25000000,
+            "image": "http://localhost:3000/img/iphoneAir-512.webp",
+            "info": "Miễn phí giao hàng"
+        },
+        {
+            "id": 5,
+            "name": "iPhone 17 Pro 512GB ",
+            "price": 30000000,
+            "image": "http://localhost:3000/img/iphone17pro.webp",
+            "info": "Miễn phí giao hàng"
+        }
+    ],
+    "iphone": [
+        {
+            "id": 6,
+            "name": "iPhone 17 Pro Max 256GB",
+            "price": 37590000,
+            "old_price": 39500000,
+            "sale": "sale 5%",
+            "image": "http://localhost:3000/img/ip17xanh256.webp",
+            "info": "Miễn phí giao hàng"
+        },
+        {
+            "id": 7,
+            "name": "iPhone 17 Pro Max 2TB ",
+            "price": 63990000,
+            "old_price": 65399000,
+            "sale": "sale 7%",
+            "image": "http://localhost:3000/img/ip17trắng2tb.webp",
+            "info": "Miễn phí giao hàng"
+        },
+        {
+            "id": 8,
+            "name": "iPhone 17 Pro Max 1TB ",
+            "price": 54990000,
+            "old_price": 55990000,
+            "sale": "sale 1%",
+            "image": "http://localhost:3000/img/ip17xanh256.webp",
+            "info": "Miễn phí giao hàng"
+        },
+        {
+            "id": 9,
+            "name": "iPhone 17 Pro Max 512GB ",
+            "price": 45190000,
+            "old_price": 47990000,
+            "sale": "sale 6%",
+            "image": "http://localhost:3000/img/iphone17pro.webp",
+            "info": "Miễn phí giao hàng"
+        },
+        {
+            "id": 10,
+            "name": "iPhone 17 Pro Max 256GB ",
+            "price": 39590000,
+            "old_price": 39398000,
+            "sale": "sale 1%",
+            "image": "http://localhost:3000/img/ip17trắng2tb.webp",
+            "info": "Miễn phí giao hàng"
+        }
+    ],
+    "samsung": [
+        {
+            "id": 11,
+            "name": "Samsung Galaxy S25 Ultra R12/512GB",
+            "price": 28600000,
+            "old_price": 30600000,
+            "sale": "Sale 7%",
+            "image": "http://localhost:3000/img/samsungs25-512gb.webp",
+            "info": "Miễn phí giao hàng"
+        },
+        {
+            "id": 12,
+            "name": "Samsung Galaxy S25 Ultra R12/1TB",
+            "price": 35900000,
+            "old_price": 37090000,
+            "sale": "Sale 5%",
+            "image": "http://localhost:3000/img/samsungs25-1tb.webp",
+            "info": "Miễn phí giao hàng"
+        },
+        {
+            "id": 13,
+            "name": "Samsung Galaxy S25 Ultra R12/256GB",
+            "price": 26400000,
+            "old_price": 27490000,
+            "sale": "Sale 4%",
+            "image": "http://localhost:3000/img/samsungs25-256gb.webp",
+            "info": "Miễn phí giao hàng"
+        },
+        {
+            "id": 14,
+            "name": "Samsung Galaxy S25 Plus R12/256GB",
+            "price": 20990000,
+            "old_price": 25290000,
+            "sale": "Sale 17%",
+            "image": "http://localhost:3000/img/samsungs25-plus.webp",
+            "info": "Miễn phí giao hàng"
+        },
+        {
+            "id": 15,
+            "name": "Samsung Galaxy S25 R12/256G",
+            "price": 17490000,
+            "old_price": 20190000,
+            "sale": "Sale 13%",
+            "image": "http://localhost:3000/img/samsungs25.webp",
+            "info": "Miễn phí giao hàng"
+        }
+    ]
+}
